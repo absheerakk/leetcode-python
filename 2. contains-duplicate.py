@@ -1,7 +1,7 @@
 #Method 1 - Brute force (O(n^2))
 
 class Solution:
-    def containsDuplicate(self, nums: List[int]) -> bool:
+    def containsDuplicate_brute_force(self, nums: List[int]) -> bool:
         n = len(nums)
 
         for i in range(n-1):
@@ -12,8 +12,7 @@ class Solution:
     
 #Method 2 - Sort and compare adjacent element (O(nlogn))
 
-class Solution:
-    def containsDuplicate(self, nums: List[int]) -> bool:
+    def containsDuplicate_sort(self, nums: List[int]) -> bool:
         nums.sort()
         n = len(nums)
 
@@ -24,8 +23,7 @@ class Solution:
     
 #Method 3 - hash set (O(n)) [OPTIMAL SOLUTION] - prefer this
 
-class Solution:
-    def containsDuplicate(self, nums: List[int]) -> bool:
+    def containsDuplicate_hashSet(self, nums: List[int]) -> bool:
         seen = set()
 
         for num in nums: 
@@ -38,8 +36,7 @@ class Solution:
     #gives more detail with the count of each element
     # used for frequency count, character count, grouping etc
 
-class Solution:
-    def containsDuplicate(self, nums: List[int]) -> bool:
+    def containsDuplicate_hashTable(self, nums: List[int]) -> bool:
         seen = {}
 
         for num in nums: 
