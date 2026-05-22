@@ -1,7 +1,7 @@
 # Method 1 - Brute Force approach (O(n^2))
 
 class Solution:
-    def twoSum(self, nums: List[int], target: int) -> List[int]:
+    def twoSum_Brute_Force(self, nums: List[int], target: int) -> List[int]:
         n = len(nums)
 
         for i in range(n-1):
@@ -13,8 +13,7 @@ class Solution:
 
 # Method 2 - Two pass Hash Table 
 
-class Solution:
-    def twoSum(self, nums: List[int], target: int) -> List[int]:
+    def twoSum_two_pass_hash_table(self, nums: List[int], target: int) -> List[int]:
         numMap = {} #hash table
         n = len(nums)
 
@@ -30,8 +29,7 @@ class Solution:
 
 # Method 3 - One pass Hash Table [OPTIMAL SOLUTION]
 
-class Solution:
-    def twoSum(self, nums: List[int], target: int) -> List[int]:
+    def twoSum_one_pass_hash_table(self, nums: List[int], target: int) -> List[int]:
         numMap = {} #hash table
         n = len(nums)
         
